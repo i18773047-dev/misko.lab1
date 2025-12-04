@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма реєстрації</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Головна</a> |
+    <a href="register.html">Реєстрація</a> |
+    <a href="survey.html">Опитувальник</a>
+  </nav>
+  <hr>
+
+  <h1>Форма реєстрації</h1>
+
+  <form>
+    <label for="email">Електронна пошта:</label><br>
+    <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+    <label for="password">Пароль:</label><br>
+    <input type="password" id="password" name="password" placeholder="Введіть пароль" minlength="6" required><br><br>
+
+    <label for="password2">Повторіть пароль:</label><br>
+    <input type="password" id="password2" name="password2" placeholder="Ще раз пароль" required><br><br>
+
+    <button type="submit">Підтвердити</button>
+    <button type="reset">Очистити</button>
+  </form>
+
+</body>
+</html>

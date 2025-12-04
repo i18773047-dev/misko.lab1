@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Опитувальник</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Головна</a> |
+    <a href="register.html">Реєстрація</a> |
+    <a href="survey.html">Опитувальник</a>
+  </nav>
+  <hr>
+
+  <h1>Опитувальник</h1>
+
+  <form>
+
+    <label for="name">Ваше ім’я:</label><br>
+    <input type="text" id="name" name="name" placeholder="Введіть ім’я" required><br><br>
+
+    <label for="email">Електронна пошта:</label><br>
+    <input type="email" id="email" name="email" placeholder="name@example.com" required><br><br>
+
+    <label for="age">Ваш вік:</label><br>
+    <input type="number" id="age" name="age" min="5" max="120" placeholder="Ваш вік"><br><br>
+
+    <fieldset>
+      <legend>Який ваш рівень задоволеності сайтом?</legend>
+      <input type="radio" id="very-good" name="satisfaction" value="дуже добре">
+      <label for="very-good">Дуже добре</label><br>
+
+      <input type="radio" id="good" name="satisfaction" value="добре">
+      <label for="good">Добре</label><br>
+
+      <input type="radio" id="normal" name="satisfaction" value="нормально">
+      <label for="normal">Нормально</label><br>
+
+      <input type="radio" id="bad" name="satisfaction" value="погано">
+      <label for="bad">Погано</label><br>
+    </fieldset><br>
+
+    <fieldset>
+      <legend>Що б ви хотіли бачити на сайті?</legend>
+      <input type="checkbox" id="news" name="wish" value="новини">
+      <label for="news">Новини</label><br>
+
+      <input type="checkbox" id="tutorials" name="wish" value="інструкції">
+      <label for="tutorials">Інструкції</label><br>
+
+      <input type="checkbox" id="gallery" name="wish" value="галерея">
+      <label for="gallery">Галерея</label><br>
+
+      <input type="checkbox" id="forum" name="wish" value="форум">
+      <label for="forum">Форум</label><br>
+    </fieldset><br>
+
+    <label for="comment">Ваші побажання:</label><br>
+    <textarea id="comment" name="comment" placeholder="Напишіть щось..." rows="4"></textarea><br><br>
+
+    <button type="submit">Надіслати</button>
+    <button type="reset">Очистити</button>
+
+  </form>
+
+</body>
+</html>
+
